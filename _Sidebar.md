@@ -1,2 +1,2 @@
-[Home](https://github.com/dcdeiv/simpler-sidebar/wiki)
-[Download](https://github.com/dcdeiv/simpler-sidebar/wiki/Download)
+* [Home](https://github.com/dcdeiv/simpler-sidebar/wiki)
+* [Download](https://github.com/dcdeiv/simpler-sidebar/wiki/Download)
